@@ -1,0 +1,20 @@
+Date: 2/12/2026
+Time: 18:32
+Group ID: JbNhRB4orZTJxvQWyEPhfk
+Message: Hola grupo, este mensaje lo envia Python
+--------------------
+Date: 2/12/2026
+Time: 18:36
+Group ID: JbNhRB4orZTJxvQWyEPhfk
+Message: Hola grupo, este mensaje lo envia Python
+--------------------
+Date: 2/12/2026
+Time: 18:46
+Phone Number: +584129640847
+Message: ¡Hola alexander! Este es un mensaje automatizado
+--------------------
+Date: 2/12/2026
+Time: 18:47
+Phone Number: +584146074359
+Message: ¡Hola sebastian! Este es un mensaje automatizado
+--------------------
