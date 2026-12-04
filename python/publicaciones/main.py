@@ -2,12 +2,12 @@ import textwrap
 from controllers.post_controller import ver_publicaciones
 
 def __init__():
-  repetir = True
-  while(repetir):
+  while(True):
     opcion = menu()
     selector_vistas(opcion)
     if opcion == 5:
-      repetir = False
+      break
+
 
 def menu():
   mensaje = textwrap.dedent("""\
